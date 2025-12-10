@@ -1,0 +1,43 @@
+*{
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+body{
+  margin: 0;
+  background-color: lightcyan;
+  font-family: "Fredoka", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.container{
+  position: relative;
+  display: inline-block;
+  margin: 40px auto;
+}
+
+.game-over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  background: rgba(255,255,255,0.85);
+  text-align: center;
+  border: 3.5px dashed #023047;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 2em;
+  width: 70%;
+}
+
+.x-hover:hover::after {
+  content: "X";
+  opacity: 0.4;
+}
+
+.o-hover:hover::after {
+  content: "O";
+  opacity: 0.4;
+}
